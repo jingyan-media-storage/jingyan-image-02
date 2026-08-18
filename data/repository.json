@@ -1,0 +1,10 @@
+{
+  "system": "jingyan-media-center",
+  "type": "image",
+  "repositoryId": "image-02",
+  "repository": "jingyan-media-storage/jingyan-image-02",
+  "owner": "jingyan-media-storage",
+  "layout": "bucket-v1",
+  "bucketSize": 1000,
+  "createdAt": "2026-08-18T05:38:40.219Z"
+}
