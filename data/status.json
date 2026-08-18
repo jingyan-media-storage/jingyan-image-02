@@ -1,0 +1,18 @@
+{
+  "system": "jingyan-media-center",
+  "repository": "jingyan-media-storage/jingyan-image-02",
+  "id": "image-02",
+  "type": "image",
+  "usedMB": 0,
+  "targetMB": 700,
+  "overflowToleranceMB": 10,
+  "status": "standby",
+  "state": "standby",
+  "layout": "bucket-v1",
+  "bucketSize": 1000,
+  "fileCount": 0,
+  "firstMediaId": null,
+  "lastMediaId": null,
+  "preparedAt": "2026-08-18T05:38:43.088Z",
+  "updatedAt": "2026-08-18T05:38:43.088Z"
+}
